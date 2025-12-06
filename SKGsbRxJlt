@@ -1,0 +1,21 @@
+```python
+import random
+
+list_of_words = ['apple', 'banana', 'orange', 'grape', 'watermelon']
+random_word = random.choice(list_of_words)
+
+print("Random word chosen: ", random_word)
+
+list_of_numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random_number = random.choice(list_of_numbers)
+
+print("Random number chosen: ", random_number)
+
+random_float = random.uniform(1.0, 10.0)
+
+print("Random float chosen: ", random_float)
+
+random_bool = random.choice([True, False])
+
+print("Random boolean chosen: ", random_bool)
+```
